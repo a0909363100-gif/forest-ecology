@@ -2,6 +2,8 @@
 
 高考三級與台大碩班「森林生態學」複習 App：81 題歷屆標準答案、30 個台大名詞、55 題命題預測、214 個名詞解釋。
 
+網址：https://a0909363100-gif.github.io/forest-ecology/
+
 ## 開啟網址（第一次設定）
 
 1. Settings → General → 最下方 Danger Zone → Change visibility → Change to public。
